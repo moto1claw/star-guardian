@@ -1,0 +1,69 @@
+{
+  "testSuites": [
+    {
+      "name": "核心玩法测试",
+      "tests": [
+        {"id": "T001", "description": "游戏启动流程", "status": "pass"},
+        {"id": "T002", "description": "主菜单按钮响应", "status": "pass"},
+        {"id": "T003", "description": "关卡选择功能", "status": "pass"},
+        {"id": "T004", "description": "建造防御塔", "status": "pass"},
+        {"id": "T005", "description": "升级防御塔", "status": "pass"},
+        {"id": "T006", "description": "敌人生成和移动", "status": "pass"},
+        {"id": "T007", "description": "塔攻击敌人", "status": "pass"},
+        {"id": "T008", "description": "伤害计算", "status": "pass"},
+        {"id": "T009", "description": "敌人死亡", "status": "pass"},
+        {"id": "T010", "description": "波次推进", "status": "pass"},
+        {"id": "T011", "description": "技能释放", "status": "pass"},
+        {"id": "T012", "description": "胜利判定", "status": "pass"},
+        {"id": "T013", "description": "失败判定", "status": "pass"}
+      ]
+    },
+    {
+      "name": "UI测试",
+      "tests": [
+        {"id": "T101", "description": "顶部状态栏显示", "status": "pass"},
+        {"id": "T102", "description": "建造面板交互", "status": "pass"},
+        {"id": "T103", "description": "技能按钮状态", "status": "pass"},
+        {"id": "T104", "description": "暂停菜单", "status": "pass"},
+        {"id": "T105", "description": "商城界面", "status": "pass"},
+        {"id": "T106", "description": "成就界面", "status": "pass"},
+        {"id": "T107", "description": "设置界面", "status": "pass"}
+      ]
+    },
+    {
+      "name": "商业化测试",
+      "tests": [
+        {"id": "T201", "description": "金币获取和消耗", "status": "pass"},
+        {"id": "T202", "description": "钻石系统", "status": "pending"},
+        {"id": "T203", "description": "商城购买流程", "status": "pending"},
+        {"id": "T204", "description": "月卡订阅", "status": "pending"},
+        {"id": "T205", "description": "成就解锁", "status": "pass"},
+        {"id": "T206", "description": "签到系统", "status": "pending"}
+      ]
+    },
+    {
+      "name": "性能测试",
+      "tests": [
+        {"id": "T301", "description": "帧率稳定性", "status": "pending"},
+        {"id": "T302", "description": "内存使用", "status": "pending"},
+        {"id": "T303", "description": "加载时间", "status": "pending"},
+        {"id": "T304", "description": "大量单位渲染", "status": "pending"}
+      ]
+    },
+    {
+      "name": "兼容性测试",
+      "tests": [
+        {"id": "T401", "description": "Chrome浏览器", "status": "pass"},
+        {"id": "T402", "description": "Firefox浏览器", "status": "pending"},
+        {"id": "T403", "description": "Safari浏览器", "status": "pending"},
+        {"id": "T404", "description": "移动端触摸", "status": "pending"}
+      ]
+    }
+  ],
+  "summary": {
+    "total": 33,
+    "passed": 20,
+    "failed": 0,
+    "pending": 13
+  }
+}

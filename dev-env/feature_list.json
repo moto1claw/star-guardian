@@ -1,0 +1,369 @@
+{
+  "project": "星辰守护者 - Star Guardian",
+  "description": "H5商业化塔防游戏",
+  "version": "1.0.0",
+  "totalFeatures": 45,
+  "completedFeatures": 20,
+  "features": [
+    {
+      "id": "F001",
+      "category": "core",
+      "priority": "critical",
+      "description": "游戏启动画面和加载",
+      "passes": true,
+      "testSteps": ["启动游戏", "显示加载画面", "进入主菜单"]
+    },
+    {
+      "id": "F002",
+      "category": "core",
+      "priority": "critical",
+      "description": "主菜单界面",
+      "passes": true,
+      "testSteps": ["显示游戏标题", "显示开始游戏按钮", "显示其他菜单选项"]
+    },
+    {
+      "id": "F003",
+      "category": "core",
+      "priority": "critical",
+      "description": "游戏主界面-战场",
+      "passes": true,
+      "testSteps": ["显示地图路径", "显示顶部状态栏", "显示底部建造面板"]
+    },
+    {
+      "id": "F004",
+      "category": "core",
+      "priority": "critical",
+      "description": "5种防御塔建造",
+      "passes": true,
+      "testSteps": ["点击建造面板", "选择塔类型", "在空地建造"]
+    },
+    {
+      "id": "F005",
+      "category": "core",
+      "priority": "critical",
+      "description": "防御塔攻击系统",
+      "passes": true,
+      "testSteps": ["敌人进入射程", "塔自动攻击", "显示攻击效果"]
+    },
+    {
+      "id": "F006",
+      "category": "core",
+      "priority": "critical",
+      "description": "敌人沿路径移动",
+      "passes": true,
+      "testSteps": ["敌人生成", "沿路径移动", "到达终点扣血"]
+    },
+    {
+      "id": "F007",
+      "category": "core",
+      "priority": "critical",
+      "description": "敌人波次系统",
+      "passes": true,
+      "testSteps": ["波次开始", "生成敌人", "波次结束判定"]
+    },
+    {
+      "id": "F008",
+      "category": "core",
+      "priority": "critical",
+      "description": "塔升级系统(3级)",
+      "passes": true,
+      "testSteps": ["点击已建造的塔", "显示升级选项", "消耗金币升级"]
+    },
+    {
+      "id": "F009",
+      "category": "core",
+      "priority": "critical",
+      "description": "技能系统-导弹",
+      "passes": true,
+      "testSteps": ["点击技能按钮", "消耗能量", "召唤导弹攻击"]
+    },
+    {
+      "id": "F010",
+      "category": "core",
+      "priority": "critical",
+      "description": "技能系统-冰冻",
+      "passes": true,
+      "testSteps": ["点击冰冻技能", "敌人减速/冻结", "效果持续时间"]
+    },
+    {
+      "id": "F011",
+      "category": "core",
+      "priority": "critical",
+      "description": "技能系统-治疗",
+      "passes": true,
+      "testSteps": ["点击治疗技能", "恢复生命值", "UI更新"]
+    },
+    {
+      "id": "F012",
+      "category": "core",
+      "priority": "critical",
+      "description": "技能系统-闪电",
+      "passes": true,
+      "testSteps": ["点击闪电技能", "路径上敌人受伤", "伤害计算正确"]
+    },
+    {
+      "id": "F013",
+      "category": "core",
+      "priority": "critical",
+      "description": "关卡选择界面",
+      "passes": true,
+      "testSteps": ["显示关卡列表", "显示星级", "可选择关卡"]
+    },
+    {
+      "id": "F014",
+      "category": "core",
+      "priority": "critical",
+      "description": "胜利/失败判定",
+      "passes": true,
+      "testSteps": ["胜利条件满足", "显示胜利界面", "显示失败界面"]
+    },
+    {
+      "id": "F015",
+      "category": "core",
+      "priority": "critical",
+      "description": "经济系统-金币",
+      "passes": true,
+      "testSteps": ["击杀获得金币", "波次奖励", "建造消耗金币"]
+    },
+    {
+      "id": "F016",
+      "category": "core",
+      "priority": "critical",
+      "description": "生命值系统",
+      "passes": true,
+      "testSteps": ["初始生命20", "敌人到达终点扣血", "生命为0游戏结束"]
+    },
+    {
+      "id": "F017",
+      "category": "core",
+      "priority": "critical",
+      "description": "能量系统",
+      "passes": true,
+      "testSteps": ["初始能量100", "使用技能消耗", "击杀回复能量"]
+    },
+    {
+      "id": "F018",
+      "category": "core",
+      "priority": "critical",
+      "description": "暂停功能",
+      "passes": true,
+      "testSteps": ["点击暂停按钮", "游戏暂停", "可继续游戏"]
+    },
+    {
+      "id": "F019",
+      "category": "core",
+      "priority": "critical",
+      "description": "8种敌人类型",
+      "passes": true,
+      "testSteps": ["普通怪", "精英怪", "加速怪", "飞行怪", "装甲怪", "暗影怪", "治疗怪", "BOSS"]
+    },
+    {
+      "id": "F020",
+      "category": "core",
+      "priority": "critical",
+      "description": "8个关卡",
+      "passes": true,
+      "testSteps": ["第一章5关", "第二章3关", "难度递增"]
+    },
+    {
+      "id": "F021",
+      "category": "business",
+      "priority": "high",
+      "description": "商城系统-道具购买",
+      "passes": false,
+      "testSteps": ["打开商城", "选择道具", "购买并扣除货币"]
+    },
+    {
+      "id": "F022",
+      "category": "business",
+      "priority": "high",
+      "description": "商城系统-皮肤购买",
+      "passes": false,
+      "testSteps": ["选择皮肤标签", "选择皮肤", "购买并应用"]
+    },
+    {
+      "id": "F023",
+      "category": "business",
+      "priority": "high",
+      "description": "商城系统-订阅(月卡)",
+      "passes": false,
+      "testSteps": ["选择月卡类型", "确认购买", "享受特权"]
+    },
+    {
+      "id": "F024",
+      "category": "business",
+      "priority": "high",
+      "description": "成就系统",
+      "passes": true,
+      "testSteps": ["显示成就列表", "解锁成就", "领取奖励"]
+    },
+    {
+      "id": "F025",
+      "category": "business",
+      "priority": "high",
+      "description": "设置系统-音量调节",
+      "passes": true,
+      "testSteps": ["打开设置", "拖动音量滑块", "音量变化"]
+    },
+    {
+      "id": "F026",
+      "category": "business",
+      "priority": "high",
+      "description": "设置系统-画质选择",
+      "passes": true,
+      "testSteps": ["选择画质", "切换画质设置"]
+    },
+    {
+      "id": "F027",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "音效系统-背景音乐",
+      "passes": false,
+      "testSteps": ["主菜单播放音乐", "战斗音乐切换", "音量控制"]
+    },
+    {
+      "id": "F028",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "音效系统-战斗音效",
+      "passes": false,
+      "testSteps": ["建造音效", "攻击音效", "敌人死亡音效"]
+    },
+    {
+      "id": "F029",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "动画特效-塔攻击特效",
+      "passes": false,
+      "testSteps": ["激光塔激光束", "炮台塔爆炸", "雷电链效果"]
+    },
+    {
+      "id": "F030",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "动画特效-敌人受击特效",
+      "passes": false,
+      "testSteps": ["受击闪烁", "死亡爆炸", "减速特效"]
+    },
+    {
+      "id": "F031",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "动画特效-UI动效",
+      "passes": false,
+      "testSteps": ["按钮悬停动画", "建造光效", "升级光效"]
+    },
+    {
+      "id": "F032",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "每日签到系统",
+      "passes": false,
+      "testSteps": ["显示签到日历", "签到领取奖励", "连续签到奖励"]
+    },
+    {
+      "id": "F033",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "每日任务系统",
+      "passes": false,
+      "testSteps": ["显示任务列表", "完成任务", "领取奖励"]
+    },
+    {
+      "id": "F034",
+      "category": "enhanced",
+      "priority": "medium",
+      "description": "战令系统(Battle Pass)",
+      "passes": false,
+      "testSteps": ["显示战令等级", "获取经验", "领取奖励"]
+    },
+    {
+      "id": "F035",
+      "category": "social",
+      "priority": "medium",
+      "description": "排行榜系统",
+      "passes": false,
+      "testSteps": ["显示排行榜", "排名显示", "自己的排名"]
+    },
+    {
+      "id": "F036",
+      "category": "social",
+      "priority": "medium",
+      "description": "好友系统",
+      "passes": false,
+      "testSteps": ["添加好友", "好友列表", "赠送体力"]
+    },
+    {
+      "id": "F037",
+      "category": "social",
+      "priority": "medium",
+      "description": "公会系统",
+      "passes": false,
+      "testSteps": ["创建/加入公会", "公会捐献", "公会技能"]
+    },
+    {
+      "id": "F038",
+      "category": "optimization",
+      "priority": "medium",
+      "description": "性能优化-60FPS稳定",
+      "passes": false,
+      "testSteps": ["帧率显示", "大量敌人时流畅", "无明显卡顿"]
+    },
+    {
+      "id": "F039",
+      "category": "optimization",
+      "priority": "medium",
+      "description": "内存优化",
+      "passes": false,
+      "testSteps": ["长时间运行", "内存无泄漏", "对象正确回收"]
+    },
+    {
+      "id": "F040",
+      "category": "optimization",
+      "priority": "medium",
+      "description": "加载优化",
+      "passes": false,
+      "testSteps": ["首次加载快", "资源缓存", "进度显示"]
+    },
+    {
+      "id": "F041",
+      "category": "mobile",
+      "priority": "medium",
+      "description": "移动端适配-触摸操作",
+      "passes": false,
+      "testSteps": ["触摸建造", "触摸升级", "触摸释放技能"]
+    },
+    {
+      "id": "F042",
+      "category": "mobile",
+      "priority": "medium",
+      "description": "移动端适配-响应式布局",
+      "passes": false,
+      "testSteps": ["不同屏幕尺寸", "自适应布局", "操作区域优化"]
+    },
+    {
+      "id": "F043",
+      "category": "data",
+      "priority": "high",
+      "description": "本地存储-游戏存档",
+      "passes": false,
+      "testSteps": ["保存进度", "读取存档", "自动保存"]
+    },
+    {
+      "id": "F044",
+      "category": "data",
+      "priority": "high",
+      "description": "数据统计",
+      "passes": false,
+      "testSteps": ["击杀统计", "金币统计", "通关统计"]
+    },
+    {
+      "id": "F045",
+      "category": "data",
+      "priority": "high",
+      "description": "商业化数据埋点",
+      "passes": false,
+      "testSteps": ["关键事件上报", "付费事件", "留存统计"]
+    }
+  ]
+}
