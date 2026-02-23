@@ -66,8 +66,16 @@ export class MenuScene extends Phaser.Scene {
     createTopButtons() {
         const { width } = this.cameras.main;
         
-        const achievementBtn = this.createSmallButton(width - 150, 50, '🏆 成就', 0xffaa00, () => this.goToAchievement());
-        const settingsBtn = this.createSmallButton(width - 60, 50, '⚙️ 设置', 0x6688ff, () => this.goToSettings());
+        const achievementBtn = this.createSmallButton(width - 230, 50, '🏆 成就', 0xffaa00, () => this.goToAchievement());
+        const dailyBtn = this.createSmallButton(width - 140, 50, '📅 签到', 0x44cc44, () => this.goToDailyCheckIn());
+        const settingsBtn = this.createSmallButton(width - 50, 50, '⚙️', 0x6688ff, () => this.goToSettings());
+    }
+
+    goToDailyCheckIn() {
+        this.cameras.main.fadeOut(300, 0, 0, 0);
+        this.time.delayedCall(300, () => {
+            this.scene.start('DailyCheckInScene');
+        });
     }
 
     createSmallButton(x, y, text, color, callback) {

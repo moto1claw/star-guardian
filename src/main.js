@@ -5,6 +5,7 @@ import { LevelSelectScene } from './scenes/LevelSelectScene.js';
 import { AchievementScene } from './scenes/AchievementScene.js';
 import { ShopScene } from './scenes/ShopScene.js';
 import { SettingsScene } from './scenes/SettingsScene.js';
+import { DailyCheckInScene } from './scenes/DailyCheckInScene.js';
 
 const config = {
     type: Phaser.AUTO,
@@ -18,7 +19,7 @@ const config = {
             debug: false
         }
     },
-    scene: [BootScene, MenuScene, GameScene, LevelSelectScene, AchievementScene, ShopScene, SettingsScene]
+    scene: [BootScene, MenuScene, GameScene, LevelSelectScene, AchievementScene, ShopScene, SettingsScene, DailyCheckInScene]
 };
 
 window.game = new Phaser.Game(config);
