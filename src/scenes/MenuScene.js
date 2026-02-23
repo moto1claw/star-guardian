@@ -50,12 +50,79 @@ export class MenuScene extends Phaser.Scene {
         const { width, height } = this.cameras.main;
         
         const buttonConfigs = [
-            { text: '开始游戏', y: 380, color: 0x4488ff, action: () => this.startGame() },
-            { text: '游戏说明', y: 460, color: 0x44aa88, action: () => this.showHelp() }
+            { text: '开始游戏', y: 340, color: 0x4488ff, action: () => this.startGame() },
+            { text: '关卡选择', y: 420, color: 0x44aa88, action: () => this.goToLevelSelect() },
+            { text: '商城', y: 500, color: 0xff66aa, action: () => this.goToShop() },
+            { text: '游戏说明', y: 580, color: 0x8866cc, action: () => this.showHelp() }
         ];
 
         buttonConfigs.forEach(config => {
             const btn = this.createButton(width / 2, config.y, config.text, config.color, config.action);
+        });
+        
+        this.createTopButtons();
+    }
+
+    createTopButtons() {
+        const { width } = this.cameras.main;
+        
+        const achievementBtn = this.createSmallButton(width - 150, 50, '🏆 成就', 0xffaa00, () => this.goToAchievement());
+        const settingsBtn = this.createSmallButton(width - 60, 50, '⚙️ 设置', 0x6688ff, () => this.goToSettings());
+    }
+
+    createSmallButton(x, y, text, color, callback) {
+        const container = this.add.container(x, y);
+        
+        const bg = this.add.graphics();
+        bg.fillStyle(color, 0.8);
+        bg.fillRoundedRect(-50, -20, 100, 40, 8);
+        
+        const label = this.add.text(0, 0, text, {
+            fontSize: '14px',
+            fontFamily: 'Microsoft YaHei',
+            color: '#ffffff'
+        }).setOrigin(0.5);
+        
+        container.add([bg, label]);
+        container.setSize(100, 40);
+        container.setInteractive({ useHandCursor: true });
+        
+        container.on('pointerover', () => {
+            this.tweens.add({ targets: container, scale: 1.1, duration: 100 });
+        });
+        container.on('pointerout', () => {
+            this.tweens.add({ targets: container, scale: 1, duration: 100 });
+        });
+        container.on('pointerdown', callback);
+        
+        return container;
+    }
+
+    goToLevelSelect() {
+        this.cameras.main.fadeOut(300, 0, 0, 0);
+        this.time.delayedCall(300, () => {
+            this.scene.start('LevelSelectScene');
+        });
+    }
+
+    goToShop() {
+        this.cameras.main.fadeOut(300, 0, 0, 0);
+        this.time.delayedCall(300, () => {
+            this.scene.start('ShopScene');
+        });
+    }
+
+    goToAchievement() {
+        this.cameras.main.fadeOut(300, 0, 0, 0);
+        this.time.delayedCall(300, () => {
+            this.scene.start('AchievementScene');
+        });
+    }
+
+    goToSettings() {
+        this.cameras.main.fadeOut(300, 0, 0, 0);
+        this.time.delayedCall(300, () => {
+            this.scene.start('SettingsScene');
         });
     }
 
